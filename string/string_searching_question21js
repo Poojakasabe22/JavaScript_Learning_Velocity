@@ -1,0 +1,9 @@
+// Part 4: Searching
+// 21.
+// Find the position of "Script".
+// JavaScript
+
+
+let text = "JavaScript";
+
+console.log(text.indexOf("Script"));
